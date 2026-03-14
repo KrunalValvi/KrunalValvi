@@ -1,5 +1,5 @@
-<!-- HEADER WAVE TOP -->
-<!-- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=header&text=Krunal%20Valvi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%2B%20Full%20Stack%20Developer%20%7C%20Gujarat%2C%20India%20%F0%9F%87%AE%F0%9F%87%B3&descAlignY=60&descSize=16" /> -->
+# Hi, I'm Krunal Valvi 👋
+### Backend + Full Stack Developer · Gujarat, India 🇮🇳
 
 <br/>
 
