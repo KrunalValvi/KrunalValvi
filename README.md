@@ -3,7 +3,7 @@
 <!-- Animated header -->
 <!-- <img src="https://readme-typing-svg.demolab.com?font=Syne&weight=800&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+Krunal+Valvi+%F0%9F%91%8B;Backend+%2B+AI+Developer+from+Gujarat%2C+India;Building+real+products+that+solve+real+problems;React+%7C+Python+%7C+FastAPI+%7C+TypeScript" alt="Typing SVG" /> -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Syne&weight=800&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+Krunal+Valvi+%F0%9F%91%8B;AI+Developer+from+Gujarat%2C+India;Building+real+products;React+%7C+Python;FastAPI+%7C+TypeScript" alt="Typing SVG" /> -->
+<img src="https://readme-typing-svg.demolab.com?font=Syne&weight=800&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+Krunal+Valvi+%F0%9F%91%8B;AI+Developer+from+Gujarat%2C+India;Building+real+products;React+%7C+Python;FastAPI+%7C+TypeScript" alt="Typing SVG" /> 
 
 <br/>
 
