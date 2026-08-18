@@ -43,37 +43,6 @@ React · FastAPI · Vite · Tailwind CSS · Android
 **Tools & Platforms:**  
 Git · GitHub · VS Code · Postman · Vercel
 
----
-
-## 📊 GitHub Stats
-
-> If stats cards fail to load, use the links below directly:
-- [My GitHub Profile](https://github.com/KrunalValvi)
-- [My Repositories](https://github.com/KrunalValvi?tab=repositories)
-- [My Contributions](https://github.com/KrunalValvi)
-
-<!-- Optional cards (can break sometimes due to external service limits) -->
-<div align="center">
-  <img height="165" alt="GitHub Stats"
-       src="https://github-readme-stats.vercel.app/api?username=KrunalValvi&show_icons=true&theme=default&cache_seconds=86400" />
-  <img height="165" alt="Top Languages"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrunalValvi&layout=compact&theme=default&cache_seconds=86400" />
-</div>
-
-<div align="center">
-  <img width="70%" alt="GitHub Streak"
-       src="https://streak-stats.demolab.com?user=KrunalValvi&theme=default" />
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=KrunalValvi&theme=tokyo-night)](https://github.com/KrunalValvi)
-
-</div>
 
 ---
 
