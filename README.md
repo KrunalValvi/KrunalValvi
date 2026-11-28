@@ -4,7 +4,7 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/krunalvalvi)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/krunal_valvi_)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/krunall.25)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krunalvalvi05@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/KrunalValvi?style=for-the-badge&label=Followers&logo=github)](https://github.com/KrunalValvi)
 [![Profile Views](https://komarev.com/ghpvc/?username=KrunalValvi&style=for-the-badge&label=Profile+Views)](https://github.com/KrunalValvi)
